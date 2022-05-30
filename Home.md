@@ -6,4 +6,4 @@ Hola mundo
 
 ### Para mayor informacion
 
-[Escribame aqui](Contacto)
+[Escribame aqui](https://github.com/javimcl/avengers-curso/wiki/Contact)
